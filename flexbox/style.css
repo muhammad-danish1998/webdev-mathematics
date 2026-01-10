@@ -1,0 +1,39 @@
+article {
+  height: 100vh;
+  background-size: contain;
+  border: 2px solid red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-attachment: fixed;
+}
+.part_1 {
+  background-image: url("https://images.pexels.com/photos/3551498/pexels-photo-3551498.jpeg");
+
+  background-size: contain;
+  border: 2px solid red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.part_2 {
+  background-image: url("https://images.pexels.com/photos/631292/pexels-photo-631292.jpeg");
+  background-size: contain;
+  border: 2px solid red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+h1 {
+  color: black;
+}

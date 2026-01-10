@@ -1,0 +1,43 @@
+.father {
+  border: 2px solid black;
+  width: 150px;
+  /* height: 100px; */
+
+  display: flex;
+  flex-wrap: wrap;
+}
+body {
+  border: 2px solid black;
+  width: 150px;
+  /* height: 100px; */
+
+  display: flex;
+  flex-wrap: wrap;
+  
+}
+.dev1 {
+  background-color: red;
+  height: 50px;
+  width: 50px;
+  margin: 2px;
+  position: sticky;
+  right: 0;
+}
+.dev2 {
+  background-color: green;
+  height: 50px;
+  width: 50px;
+  margin: 2px;
+}
+.dev3 {
+  background-color: black;
+  height: 50px;
+  width: 50px;
+  margin: 2px;
+}
+.dev4 {
+  background-color: yellow;
+  height: 50px;
+  width: 50px;
+  margin: 2px;
+}
